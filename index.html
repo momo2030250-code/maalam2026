@@ -1,0 +1,635 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منظم مكتب خشبي فاخر | ابدأ يومك بتنظيم وأناقة</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Readex+Pro:wght@500;700&display=swap');
+
+    :root {
+      --bg: #f5eee4;
+      --bg-soft: #faf6f0;
+      --wood-dark: #2f1f15;
+      --wood-deep: #5a3a25;
+      --wood-mid: #8a5c3d;
+      --beige: #d7bea1;
+      --gold: #d4ab6b;
+      --gold-soft: #efdec2;
+      --text: #3d291b;
+      --muted: #6b5241;
+      --white: #fffdf9;
+      --shadow: 0 16px 38px rgba(47, 31, 21, 0.14);
+      --radius-xl: 26px;
+      --radius-lg: 18px;
+      --radius-md: 14px;
+      --transition: 300ms ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Cairo", sans-serif;
+      color: var(--text);
+      line-height: 1.8;
+      background:
+        radial-gradient(circle at 90% 0%, rgba(212, 171, 107, 0.16), transparent 40%),
+        radial-gradient(circle at 8% 12%, rgba(138, 92, 61, 0.08), transparent 32%),
+        var(--bg);
+    }
+
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1140px, 92%);
+      margin-inline: auto;
+    }
+
+    .site-nav {
+      position: relative;
+      z-index: 20;
+      padding: 12px 0;
+      background: rgba(255, 253, 249, 0.55);
+      border-bottom: 1px solid rgba(120, 108, 95, 0.18);
+      backdrop-filter: blur(2px);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .nav-logo-link {
+      display: inline-flex;
+    }
+
+    .nav-logo {
+      width: 54px;
+      height: 54px;
+      object-fit: contain;
+      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.28));
+    }
+
+    .section {
+      padding: 86px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-head h2 {
+      font-family: "Readex Pro", sans-serif;
+      font-size: clamp(1.7rem, 3vw, 2.35rem);
+      color: var(--wood-dark);
+      margin-bottom: 8px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+
+    .btn {
+      border: 0;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 58px;
+      padding: 0 30px;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+    }
+
+    .btn-whatsapp {
+      color: #fff;
+      background: linear-gradient(135deg, #1f804f, #27a765);
+      box-shadow: 0 12px 30px rgba(28, 126, 78, 0.32);
+    }
+
+    .btn-whatsapp-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-3px);
+      filter: brightness(1.03);
+      box-shadow: 0 16px 34px rgba(28, 126, 78, 0.45);
+    }
+
+    .hero {
+      min-height: 92vh;
+      display: grid;
+      place-items: center;
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      padding: 42px 0;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url('صورة واقعية فاخرة لمنظم مكتبي خشبي في منتصف مكتب عصري._حول المنظم أدوات مكتبية مرتبة بأناقة مثل قلم فاخر، دفتر ملاحظات، كوب قهوة، هاتف ذكي ونظارات._يوجد لابتوب مفتوح بجانب المنظم._أشعة شروق الشمس الذهبية تدخل من نافذة.jpg');
+      background-size: cover;
+      background-position: center;
+      z-index: -3;
+      transform: scale(1.03);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(120deg, rgba(33, 20, 13, 0.76) 10%, rgba(77, 49, 29, 0.52) 50%, rgba(211, 164, 95, 0.26) 100%),
+        radial-gradient(circle at 78% 12%, rgba(255, 213, 141, 0.45), transparent 34%);
+      z-index: -2;
+    }
+
+    .hero-content {
+      max-width: 700px;
+      margin-inline: auto;
+      text-align: center;
+      color: #fff;
+      padding: clamp(22px, 4vw, 36px);
+      border-radius: 0;
+      border: 0;
+      background: transparent;
+      backdrop-filter: none;
+      box-shadow: none;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      margin-bottom: 12px;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #f9ebd3;
+      background: rgba(212, 171, 107, 0.22);
+      border: 1px solid rgba(255, 240, 212, 0.26);
+    }
+
+    .hero h1 {
+      font-family: "Readex Pro", sans-serif;
+      font-size: clamp(2rem, 4.7vw, 3.4rem);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: clamp(1rem, 1.8vw, 1.15rem);
+      color: #f3e8d8;
+      margin-bottom: 22px;
+    }
+
+    .hero-tags {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .hero-tags span {
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: 1px solid rgba(255, 236, 206, 0.3);
+      background: rgba(255, 253, 246, 0.12);
+      color: #f9ebd3;
+    }
+
+    .hero-content .btn-whatsapp {
+      margin-inline: auto;
+    }
+
+    .features {
+      background: var(--bg-soft);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(90, 58, 37, 0.12);
+      padding: 22px 18px;
+      box-shadow: 0 10px 24px rgba(47, 31, 21, 0.09);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 30px rgba(47, 31, 21, 0.15);
+    }
+
+    .icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 12px;
+      font-size: 1.22rem;
+      color: var(--wood-dark);
+      background: linear-gradient(150deg, var(--gold-soft), var(--gold));
+    }
+
+    .feature-card h3 {
+      color: var(--wood-dark);
+      margin-bottom: 5px;
+      font-size: 1.04rem;
+    }
+
+    .feature-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr 1fr;
+      grid-auto-rows: 230px;
+      gap: 14px;
+    }
+
+    .gallery-item {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(90, 58, 37, 0.14);
+      box-shadow: 0 10px 24px rgba(47, 31, 21, 0.11);
+      background: #f0e2d2;
+      position: relative;
+    }
+
+    .gallery-item.large {
+      grid-row: span 2;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 420ms ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      left: 10px;
+      background: rgba(33, 21, 14, 0.52);
+      color: #f7e8d1;
+      padding: 6px 10px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      backdrop-filter: blur(2px);
+    }
+
+    .testimonials {
+      background: linear-gradient(180deg, #f7efe4, #f2e4d2);
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .review-card {
+      border-radius: var(--radius-lg);
+      background: rgba(255, 252, 248, 0.9);
+      border: 1px solid rgba(90, 58, 37, 0.1);
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(47, 31, 21, 0.08);
+    }
+
+    .review-stars {
+      color: #c88f44;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    .review-card p {
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    .reviewer {
+      font-weight: 800;
+      color: var(--wood-dark);
+      font-size: 0.93rem;
+    }
+
+    .final-cta {
+      padding: 90px 0;
+    }
+
+    .cta-box {
+      border-radius: var(--radius-xl);
+      padding: clamp(30px, 5vw, 56px);
+      text-align: center;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(255, 228, 189, 0.26);
+      background:
+        linear-gradient(130deg, rgba(67, 42, 27, 0.62), rgba(133, 86, 51, 0.52)),
+        url("صورة احترافية راقية لمنظم مكتب خشبي فاخر مصنوع يدوياً من الخشب الطبيعي الصلب في مكتب منزلي في الصباح الباكر. شعاع شمس ذهبي يدخل مباشرة من نافذة قريبة، مما يخلق ضوءاً دافئاً وناعماً وظلالاً واقعية عبر تعريقات وأنسجة ال.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      box-shadow: 0 20px 42px rgba(34, 21, 14, 0.35);
+    }
+
+    .cta-box::after {
+      content: "";
+      position: absolute;
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      left: -30px;
+      top: -70px;
+      background: radial-gradient(circle, rgba(255, 213, 141, 0.38), transparent 65%);
+      filter: blur(2px);
+      pointer-events: none;
+      animation: glow 3s ease-in-out infinite alternate;
+    }
+
+    .cta-box h2 {
+      font-family: "Readex Pro", sans-serif;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      margin-bottom: 8px;
+    }
+
+    .cta-box p {
+      color: #f8ebd5;
+      margin-bottom: 20px;
+      font-size: 1.04rem;
+    }
+
+    .cta-box .btn-whatsapp {
+      min-height: 62px;
+      font-size: 1.1rem;
+      padding-inline: 40px;
+      box-shadow: 0 0 0 rgba(41, 170, 103, 0.4);
+      animation: pulse 2.2s infinite;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: 720ms ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes glow {
+      from {
+        transform: scale(0.92);
+        opacity: 0.6;
+      }
+      to {
+        transform: scale(1.08);
+        opacity: 1;
+      }
+    }
+
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(41, 170, 103, 0.4);
+      }
+      70% {
+        box-shadow: 0 0 0 18px rgba(41, 170, 103, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(41, 170, 103, 0);
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .gallery-item.large {
+        grid-column: span 2;
+        grid-row: span 1;
+      }
+
+      .review-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section {
+        padding: 66px 0;
+      }
+
+      .hero {
+        min-height: 86vh;
+      }
+
+      .features-grid,
+      .gallery-grid,
+      .review-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-auto-rows: 210px;
+      }
+
+      .gallery-item.large {
+        grid-column: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-nav" aria-label="شريط التنقل">
+    <div class="container nav-inner">
+      <a class="nav-logo-link" href="#home" aria-label="الصفحة الرئيسية">
+        <img class="nav-logo" src="logo.png" alt="شعار العلامة" />
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content reveal">
+          <span class="hero-badge">ارتقِ بإنتاجيتك مع منظم المكتب الخشبي: أناقة طبيعية لمساحة عمل ملهمة.</span>
+          <h1>منظم المكتب الخشبي لمسة فخامة تعكس هويتك المهنية</h1>
+          <p>أن مكتبك هو مرآة نجاحك.. نظم تفاصيلك بلمسة خشبية راقية تجمع بين العملية والفخامة. ابدأ يومك بتركيز عالٍ وأناقة لا تضاهى</p>
+          <div class="hero-tags" aria-label="مزايا سريعة">
+            
+          </div>
+          <a class="btn btn-whatsapp" href="https://wa.me/212600000000?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D8%B8%D9%85%20%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%AE%D8%B4%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer"><img class="btn-whatsapp-icon" src="téléchargement (3).jpg" alt="" aria-hidden="true">اطلب الآن عبر واتساب</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>مزايا مصممة لمكتب احترافي</h2>
+          <p>تفاصيل مدروسة تجمع بين الجمال، المتانة، والوظيفة اليومية.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="icon">🌲</div>
+            <h3>أصالة الخشب الطبيعي 100% </h3>
+            <p>  نستخدم خامات أصلية تتميز بملمس غني وتدرجات لونية دافئة، مما يضفي قيمة بصرية فاخرة وفورية لمساحة عملك.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon">💼</div>
+            <h3>تصميم عملي وذكي</h3>
+            <p>تم تصميم المنظم ليرتب أدواتك الأساسية بجانب اللابتوب بدقة، مما يمنحك مساحة عمل نظيفة وسير عمل واضحاً وخالياً من التشتت.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon">🛡</div>
+            <h3>متانة فائقة تدوم لسنوات</h3>
+            <p>بفضل التصنيع القوي والتشطيب المحكم، صُممت هذه القطعة لتتحمل الاستخدام اليومي الطويل والشاق دون أن تفقد بريقها أو أناقتها.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon">🪵</div>
+            <h3>صناعة يدوية دقيقة</h3>
+            <p>خضع المنتج لتشطيب حرفي يدوي دقيق، مما يمنح كل قطعة "شخصية فريدة" وجودة استثنائية تشبه تماماً علامات الأثاث الرفيعة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>معرض أسلوب الحياة</h2>
+          <p>أجواء صباحية هادئة تجمع بين ضوء الشمس، الخشب الطبيعي، وإنتاجية عالية.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item large reveal">
+            <img src="https://image.made-in-china.com/2f0j00TaCqLQrtBpoP/Wood-Docking-Station-Mobile-Phone-Cell-Holder-Charging-Office-Desk-Organizer-Nightstand-Wallet-Key-Smartwatch-Sunglasses-Storage-Dresser.webp" alt="">
+            <figcaption class="gallery-caption">ضوء الشروق يبرز دفء الخشب</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqVWGc5Qwh-diw3OxkFZCB5_LqFb7px8eFpsVO6vJjBf8dmrp2" alt="لقطة قريبة لملمس الخشب الطبيعي" />
+            <figcaption class="gallery-caption">تفاصيل خامة خشبية فاخرة</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="ChatGPT Image 4 مارس 2026، 02_58_56 ص.png" alt="">
+            <figcaption class="gallery-caption">المنظم بجانب اللابتوب</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQIlRdLCN1Xc-hhUK0bbp0pPGyrE2ZlflOmZOSosgc_q9vhl5G" alt="مساحة عمل مرتبة تعكس أجواء إنتاجية صباحية" />
+            <figcaption class="gallery-caption">مساحة عمل هادئة ومنتجة</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd7xQEnM4X8Hfiyh5gzzZAW5zJ1dz3jtoNIJsm8SVmxlB-PSn6" alt="إضاءة ذهبية على مكتب خشبي عصري" />
+            <figcaption class="gallery-caption">إضاءة ذهبية طبيعية</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>آراء العملاء</h2>
+          <p>بطابع بسيط وعملي، المنتج يحقق فرقًا واضحًا في شكل المكتب وتنظيمه.</p>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p>وصلني المنتج بنفس الإحساس اللي شفته في الصور. الخشب فاخر جدًا والمكتب صار مرتب بشكل جميل.</p>
+            <div class="reviewer">هدى - الرباط</div>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p>أكثر شيء عجبني هو كيف المنظم يندمج مع اللابتوب ويعطي انطباع احترافي أثناء العمل اليومي.</p>
+            <div class="reviewer">كريم - الدار البيضاء</div>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p>التصميم أنيق جدًا وجودة الصناعة ممتازة. فعليًا قطعة ترفع قيمة أي مساحة عمل.</p>
+            <div class="reviewer">نادية - طنجة</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="order">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2>منظم مكتب خشبي فاخر - ارتقِ بمساحة عملك اليوم.</h2>
+          <p>نظم فوضى مكتبك بلمسة فخامة طبيعية. منظم خشبي يدوي يجمع بين الأناقة والإنتاجية؛ لتجعل مساحة عملك انعكاساً لنجاحك. استثمر في تركيزك الآن</p>
+          <a class="btn btn-whatsapp" href="https://wa.me/212600000000?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D8%B8%D9%85%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%AE%D8%B4%D8%A8%D9%8A" target="_blank" rel="noopener noreferrer"><img class="btn-whatsapp-icon" src="téléchargement (3).jpg" alt="" aria-hidden="true">اطلب الآن عبر واتساب</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const revealItems = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.16 });
+
+    revealItems.forEach((item, index) => {
+      item.style.transitionDelay = `${Math.min(index * 70, 360)}ms`;
+      observer.observe(item);
+    });
+  </script>
+</body>
+</html>
